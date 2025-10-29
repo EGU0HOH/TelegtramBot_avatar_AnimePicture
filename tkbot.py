@@ -1,0 +1,1 @@
+token = 'Input your token on FatherBot'
